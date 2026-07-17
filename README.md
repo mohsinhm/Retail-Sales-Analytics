@@ -46,7 +46,11 @@ Retail-Sales-Analytics/
 ```
 
 ## Dashboard Preview
-(Add your dashboard screenshots here.)
+<img width="941" height="502" alt="img1" src="https://github.com/user-attachments/assets/5f8034f8-75e6-4c33-a902-f3c8f9ca1d78" />
+<img width="960" height="482" alt="img2" src="https://github.com/user-attachments/assets/e1c31fc2-3f21-43dd-a80a-b1255eb018ab" />
+<img width="953" height="541" alt="img3" src="https://github.com/user-attachments/assets/2eb93fcb-af16-4c8f-bd50-8bbc41cfd9a3" />
+<img width="970" height="492" alt="img4" src="https://github.com/user-attachments/assets/79203d74-ddbb-4fac-9ec2-2a913335e6e9" />
+
 
 ## Author
 **Mohsin HASAN MOHAMMED**
